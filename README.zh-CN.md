@@ -36,7 +36,7 @@
 </p>
 <p>
   <img align="right" src="./assets/repository-dates/CCCCY-ci-wxmini-kit.svg" alt="Created 2026-08-16" width="112" height="24">
-  <strong><a href="https://github.com/CCCCY-ci/wxmini-kit">wxmini-kit</a></strong> &nbsp; <span>★&nbsp;34</span><br>
+  <strong><a href="https://github.com/CCCCY-ci/wxmini-kit">wxmini-kit</a></strong> &nbsp; <span>★&nbsp;35</span><br>
   微信小程序代码包解析、扫描与解包工具套件。
 </p>
 </div>
