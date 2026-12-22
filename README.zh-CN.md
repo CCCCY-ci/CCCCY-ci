@@ -31,7 +31,7 @@
 <div>
 <p>
   <img align="right" src="./assets/repository-dates/CCCCY-ci-ctxhop.svg" alt="Created 2026-08-10" width="112" height="24">
-  <strong><a href="https://github.com/CCCCY-ci/ctxhop">ctxhop</a></strong> &nbsp; <span>★&nbsp;63</span><br>
+  <strong><a href="https://github.com/CCCCY-ci/ctxhop">ctxhop</a></strong> &nbsp; <span>★&nbsp;62</span><br>
   在另一台设备上无缝继续同一个 AI 编程会话。无需中心服务器，无需注册账号，存储完全自持。
 </p>
 <p>

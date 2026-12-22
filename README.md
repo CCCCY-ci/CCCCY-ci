@@ -31,7 +31,7 @@
 <div>
 <p>
   <img align="right" src="./assets/repository-dates/CCCCY-ci-ctxhop.svg" alt="Created 2026-08-10" width="112" height="24">
-  <strong><a href="https://github.com/CCCCY-ci/ctxhop">ctxhop</a></strong> &nbsp; <span>★&nbsp;63</span><br>
+  <strong><a href="https://github.com/CCCCY-ci/ctxhop">ctxhop</a></strong> &nbsp; <span>★&nbsp;62</span><br>
   Continue the same AI coding session on another machine. No server, no account, your own storage.
 </p>
 <p>
