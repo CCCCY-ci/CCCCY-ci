@@ -27,14 +27,14 @@
 
 <!-- Stars on the left; four supporting metrics in a 2 x 2 grid on the right -->
 <text class="hero" x="0" y="68">103</text>
-<text class="label" x="0" y="100">Star 总数 · 11 个仓库</text>
+<text class="label" x="0" y="100">Star 总数 · 12 个仓库</text>
 <text class="stat" x="440" y="29">3</text>
 <text class="label" x="440" y="47">关注者</text>
 <text class="stat" x="640" y="29">14</text>
 <text class="label" x="640" y="47">复刻</text>
 <text class="stat" x="440" y="82">3</text>
 <text class="label" x="440" y="100">参与项目</text>
-<text class="stat" x="640" y="82">987</text>
+<text class="stat" x="640" y="82">990</text>
 <text class="label" x="640" y="100">提交数</text>
 
 <!-- Star sources and activity -->
@@ -67,19 +67,19 @@
   <text class="title" x="0" y="0">贡献分布</text>
   <g transform="translate(0, 14)">
     <rect class="track" width="400" height="8" rx="4"/>
-    <g clip-path="url(#bar)"><rect class="tone0" x="0.00" y="0" width="294.63" height="8"/><rect class="tone1" x="294.63" y="0" width="103.88" height="8"/><rect class="tone2" x="398.51" y="0" width="1.49" height="8"/></g>
+    <g clip-path="url(#bar)"><rect class="tone0" x="0.00" y="0" width="294.86" height="8"/><rect class="tone1" x="294.86" y="0" width="103.65" height="8"/><rect class="tone2" x="398.51" y="0" width="1.49" height="8"/></g>
   </g>
   <g transform="translate(0, 48)">
     <circle class="tone0" cx="4" cy="-5" r="4"/>
     <text class="body" x="16" y="0">提交数</text>
-    <text class="body" text-anchor="end" x="330" y="0">987</text>
+    <text class="body" text-anchor="end" x="330" y="0">990</text>
     <text class="value" text-anchor="end" x="400" y="0">73.7%</text>
   </g>
   <g transform="translate(0, 74)">
     <circle class="tone1" cx="4" cy="-5" r="4"/>
     <text class="body" x="16" y="0">合并请求</text>
     <text class="body" text-anchor="end" x="330" y="0">348</text>
-    <text class="value" text-anchor="end" x="400" y="0">26.0%</text>
+    <text class="value" text-anchor="end" x="400" y="0">25.9%</text>
   </g>
   <g transform="translate(0, 100)">
     <circle class="tone2" cx="4" cy="-5" r="4"/>
