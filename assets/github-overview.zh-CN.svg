@@ -34,7 +34,7 @@
 <text class="label" x="640" y="47">复刻</text>
 <text class="stat" x="440" y="82">3</text>
 <text class="label" x="440" y="100">参与项目</text>
-<text class="stat" x="640" y="82">994</text>
+<text class="stat" x="640" y="82">995</text>
 <text class="label" x="640" y="100">提交数</text>
 
 <!-- Star sources and activity -->
@@ -67,19 +67,19 @@
   <text class="title" x="0" y="0">贡献分布</text>
   <g transform="translate(0, 14)">
     <rect class="track" width="400" height="8" rx="4"/>
-    <g clip-path="url(#bar)"><rect class="tone0" x="0.00" y="0" width="294.74" height="8"/><rect class="tone1" x="294.74" y="0" width="103.78" height="8"/><rect class="tone2" x="398.52" y="0" width="1.48" height="8"/></g>
+    <g clip-path="url(#bar)"><rect class="tone0" x="0.00" y="0" width="294.60" height="8"/><rect class="tone1" x="294.60" y="0" width="103.92" height="8"/><rect class="tone2" x="398.52" y="0" width="1.48" height="8"/></g>
   </g>
   <g transform="translate(0, 48)">
     <circle class="tone0" cx="4" cy="-5" r="4"/>
     <text class="body" x="16" y="0">提交数</text>
-    <text class="body" text-anchor="end" x="330" y="0">994</text>
-    <text class="value" text-anchor="end" x="400" y="0">73.7%</text>
+    <text class="body" text-anchor="end" x="330" y="0">995</text>
+    <text class="value" text-anchor="end" x="400" y="0">73.6%</text>
   </g>
   <g transform="translate(0, 74)">
     <circle class="tone1" cx="4" cy="-5" r="4"/>
     <text class="body" x="16" y="0">合并请求</text>
-    <text class="body" text-anchor="end" x="330" y="0">350</text>
-    <text class="value" text-anchor="end" x="400" y="0">25.9%</text>
+    <text class="body" text-anchor="end" x="330" y="0">351</text>
+    <text class="value" text-anchor="end" x="400" y="0">26.0%</text>
   </g>
   <g transform="translate(0, 100)">
     <circle class="tone2" cx="4" cy="-5" r="4"/>
